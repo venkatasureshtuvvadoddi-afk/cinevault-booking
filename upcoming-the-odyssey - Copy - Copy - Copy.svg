@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.2" y2="1">
+       <stop offset="0%" stop-color="#082f49"/>
+       <stop offset="50%" stop-color="#0369a1"/>
+       <stop offset="100%" stop-color="#f59e0b"/>
+     </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="70%">
+      <stop offset="40%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.64"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+     <circle cx="300" cy="300" r="120" fill="#fde68a" opacity="0.82"/>
+     <path d="M180 510 Q300 420 420 510 L390 555 L210 555 Z" fill="#090d16"/>
+     <line x1="300" y1="270" x2="300" y2="510" stroke="#090d16" stroke-width="8"/>
+     <polygon points="304,280 410,430 304,430" fill="#fef3c7" opacity="0.88"/>
+     <path d="M0 570 Q150 520 300 575 T600 560 L600 900 L0 900 Z" fill="#0c4a6e"/>
+     <path d="M0 670 Q200 610 420 680 T600 650 L600 900 L0 900 Z" fill="#041b2d"/>
+  <rect width="600" height="900" fill="url(#vignette)"/>
+</svg>

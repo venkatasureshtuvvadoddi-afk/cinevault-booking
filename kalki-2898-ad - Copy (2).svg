@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+       <stop offset="0%" stop-color="#0f0720"/>
+       <stop offset="50%" stop-color="#4c1d95"/>
+       <stop offset="100%" stop-color="#d97706"/>
+     </linearGradient>
+     <radialGradient id="halo" cx="50%" cy="40%" r="42%">
+       <stop offset="0%" stop-color="#fde047" stop-opacity="0.9"/>
+       <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.35"/>
+       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+     </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="70%">
+      <stop offset="40%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.62"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+     <circle cx="300" cy="350" r="240" fill="url(#halo)"/>
+     <circle cx="300" cy="350" r="145" fill="none" stroke="#fbbf24" stroke-width="3" opacity="0.8"/>
+     <circle cx="300" cy="350" r="115" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="12 8" opacity="0.85"/>
+     <polygon points="300,195 335,310 455,350 335,390 300,505 265,390 145,350 265,310" fill="none" stroke="#fde68a" stroke-width="2.5" opacity="0.75"/>
+     <path d="M40 900 L40 620 L110 560 L150 900 Z" fill="#090514" opacity="0.9"/>
+     <path d="M440 900 L470 540 L555 610 L555 900 Z" fill="#090514" opacity="0.9"/>
+     <polygon points="300,390 365,670 235,670" fill="#140a29" opacity="0.92"/>
+     <rect x="0" y="670" width="600" height="230" fill="#090514"/>
+  <rect width="600" height="900" fill="url(#vignette)"/>
+</svg>

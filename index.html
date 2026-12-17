@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IMOVIES — Online Movie Ticket Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../public/css/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <path d="M7 4v16M17 4v16M2 12h20" />
+          </svg>
+        </span>
+        <span>I<em>MOVIES</em></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <button id="tab-movies" class="nav-link active" type="button">Now Showing</button>
+        <button id="tab-rerelease" class="nav-link" type="button">Re-Release Movies</button>
+        <button id="tab-tickets" class="nav-link" type="button">My Tickets</button>
+        <button id="open-add-movie-btn" class="nav-link" type="button">+ Add Movie</button>
+        <button id="toggle-manage-movies-btn" class="nav-link" type="button">Remove Movies</button>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="theme-swatches" role="group" aria-label="Color theme">
+          <button type="button" class="theme-dot active" data-theme-pick="default" style="background: linear-gradient(135deg, #9333ea, #3b82f6);" title="Neon Luxe (Purple • Blue • Gold)"></button>
+          <button type="button" class="theme-dot" data-theme-pick="cyan" style="background: #06b6d4;" title="Electric Cyan"></button>
+          <button type="button" class="theme-dot" data-theme-pick="gold" style="background: #f59e0b;" title="Royal Gold"></button>
+          <button type="button" class="theme-dot" data-theme-pick="violet" style="background: #a855f7;" title="Neon Violet"></button>
+          <button type="button" class="theme-dot" data-theme-pick="emerald" style="background: #10b981;" title="Emerald Glow"></button>
+        </div>
+        <div id="nav-auth" class="nav-actions">
+          <a href="login.html" class="btn btn-ghost btn-sm">Sign In</a>
+          <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Now Showing Catalog -->
+    <div id="catalog-section" class="catalog-section">
+      <section class="hero-section">
+        <div class="hero-card">
+          <div id="hero-backdrop" class="hero-backdrop"></div>
+          <div class="hero-content">
+            <div class="hero-badges">
+              <span class="pill pill-gold">★ Featured Premiere</span>
+              <span id="hero-lang" class="pill">IMAX 3D • Dolby Atmos</span>
+            </div>
+            <h1 id="hero-title">Dune: Part Two</h1>
+            <p id="hero-synopsis">
+              Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.
+            </p>
+            <div class="hero-actions">
+              <button id="hero-book-btn" type="button" class="btn btn-primary">Book Seats Now</button>
+              <button id="hero-tickets-btn" type="button" class="btn btn-ghost">View My Tickets</button>
+            </div>
+          </div>
+
+          <div id="hero-poster" class="hero-poster-preview">
+            <img id="hero-poster-img" class="poster-img" src="../public/posters/dune-part-two.svg" alt="Featured movie poster" style="display: none;" />
+            <span id="hero-rating" class="rating-badge">★ 8.5</span>
+            <div>
+              <span id="hero-duration" class="pill" style="margin-bottom: 8px;">2h 46m</span>
+              <h3 id="hero-poster-title" style="font-family: var(--font-display); font-size: 1.25rem;">Dune: Part Two</h3>
+              <p id="hero-tagline" style="font-size: 0.78rem; color: rgba(255,255,255,0.82); margin-top: 4px;"></p>
+            </div>
+          </div>
+
+          <button id="hero-prev-btn" type="button" class="hero-nav-btn hero-prev" aria-label="Previous featured movie">‹</button>
+          <button id="hero-next-btn" type="button" class="hero-nav-btn hero-next" aria-label="Next featured movie">›</button>
+          <div id="hero-slider-dots" class="hero-slider-dots" role="tablist" aria-label="Featured slides"></div>
+        </div>
+      </section>
+
+      <!-- Updated Movies Horizontal Scroller -->
+      <section class="scroller-section">
+        <div class="scroller-header">
+          <h2>Updated Movies & Latest Releases</h2>
+          <div class="scroller-controls">
+            <button id="scroll-movies-left" type="button" class="scroll-btn" aria-label="Scroll movies left">◀</button>
+            <button id="scroll-movies-right" type="button" class="scroll-btn" aria-label="Scroll movies right">▶</button>
+          </div>
+        </div>
+        <div id="updated-movies-scroller" class="movie-scroller"></div>
+      </section>
+
+      <!-- Example Theaters Near You -->
+      <section class="scroller-section" style="margin-top: 4px;">
+        <div class="scroller-header">
+          <h2>Theaters & Multiplexes</h2>
+          <span id="active-theater-hint" style="font-size: 0.82rem; color: var(--text-secondary);">Choose any theater for showtimes</span>
+        </div>
+        <div id="theaters-strip" class="theaters-strip"></div>
+      </section>
+
+      <!-- Dynamic Show Date & Advance Booking Bar -->
+      <section class="date-selector-bar" aria-label="Show Date Selection">
+        <div class="date-bar-head">
+          <div>
+            <strong style="font-family: var(--font-display); font-size: 1.05rem;">Select Show Date (Advance Booking Open)</strong>
+            <span id="home-selected-date-label" style="display: block; font-size: 0.78rem; color: var(--text-secondary);">Showing timings &amp; seat availability</span>
+          </div>
+          <label class="advance-date-picker">
+            <span>Any Upcoming Date</span>
+            <input id="home-date-picker" class="date-input" type="date" style="width: auto; padding: 7px 10px;" />
+          </label>
+        </div>
+        <div id="home-date-pills" class="date-pills-row"></div>
+      </section>
+
+      <section class="catalog-toolbar">
+        <div id="genre-chips" class="genre-chips"></div>
+        <form id="movie-search-form" class="search-box" role="search">
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input id="movie-search" type="search" placeholder="Search movie name, genre, actor, IMAX..." autocomplete="off" />
+            <button id="search-clear-btn" class="search-clear-btn" type="button" aria-label="Clear search">✕</button>
+          </div>
+          <button id="search-submit-btn" class="btn btn-primary btn-sm" type="submit">Search</button>
+          <div id="search-dropdown" class="search-dropdown" role="listbox" aria-label="Matching movies"></div>
+        </form>
+      </section>
+
+      <div id="movies-section-head" class="section-head">
+        <h2 id="movies-heading">Now Showing in Theaters</h2>
+        <span id="movies-count" style="color: var(--text-secondary); font-size: 0.88rem;"></span>
+      </div>
+
+      <section id="movies-grid" class="movies-grid"></section>
+
+      <!-- Re-Release Movies Section -->
+      <section id="rerelease-section" class="releases-section rerelease-section" aria-label="Re-Release Movies">
+        <div class="section-head rerelease-head">
+          <div>
+            <h2>Re-Release Movies</h2>
+            <p class="rerelease-sub">Select classic blockbusters returning to IMOVIES screens, or add &amp; manage the Re-Release lineup.</p>
+          </div>
+          <div class="rerelease-head-actions">
+            <span id="rerelease-count-pill" class="pill pill-gold">0 Movies</span>
+            <button id="toggle-add-rerelease-btn" class="btn btn-primary btn-sm" type="button">+ Add Re-Release Movie</button>
+          </div>
+        </div>
+
+        <div class="rerelease-toolbar">
+          <div class="rerelease-select-group">
+            <label for="rerelease-select-dropdown">Movie Selection:</label>
+            <select id="rerelease-select-dropdown" class="rerelease-select" aria-label="Select a Re-Release movie">
+              <option value="">-- Choose a Re-Release Movie --</option>
+            </select>
+            <button id="rerelease-dropdown-select-btn" class="btn btn-primary btn-sm" type="button">Select Movie</button>
+          </div>
+          <div class="rerelease-toolbar-actions">
+            <button id="rerelease-book-selected-btn" class="btn btn-primary btn-sm" type="button" style="display: none;">Book Seats for Selected</button>
+            <button id="rerelease-remove-selected-btn" class="btn btn-ghost btn-sm" type="button" style="display: none;">Remove Selected</button>
+            <button id="rerelease-clear-selection-btn" class="btn btn-ghost btn-sm" type="button" style="display: none;">Clear Selection</button>
+          </div>
+        </div>
+
+        <div id="rerelease-selection-bar" class="rerelease-selection-bar" style="display: none;"></div>
+
+        <div id="rerelease-add-panel" class="rerelease-add-panel" style="display: none;">
+          <form id="rerelease-add-form" class="rerelease-add-form">
+            <div class="rerelease-form-head">
+              <h3>Add New Movie to Re-Release</h3>
+              <button id="rr-cancel-add-btn" class="modal-close" type="button" aria-label="Close add re-release form">✕</button>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="rr-movie-title">Movie Name *</label>
+                <div class="input-wrap">
+                  <input id="rr-movie-title" type="text" placeholder="e.g. Baahubali: The Beginning" style="padding-left: 14px;" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="rr-movie-poster">Poster Image URL (optional)</label>
+                <div class="input-wrap">
+                  <input id="rr-movie-poster" type="url" placeholder="https://..." style="padding-left: 14px;" />
+                </div>
+              </div>
+            </div>
+            <div class="form-row-3">
+              <div class="field">
+                <label for="rr-movie-year">Original Year</label>
+                <div class="input-wrap">
+                  <input id="rr-movie-year" type="number" min="1920" max="2026" value="2015" style="padding-left: 14px;" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="rr-movie-genre">Genre</label>
+                <div class="input-wrap">
+                  <input id="rr-movie-genre" type="text" placeholder="Action, Drama" style="padding-left: 14px;" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="rr-movie-tag">Re-Release Tag</label>
+                <div class="input-wrap">
+                  <input id="rr-movie-tag" type="text" placeholder="Special Encore Screening" style="padding-left: 14px;" />
+                </div>
+              </div>
+            </div>
+            <div class="rerelease-form-actions">
+              <button id="rr-submit-btn" type="submit" class="btn btn-primary btn-sm">Add Movie to Re-Release</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="rerelease-grid" class="rerelease-grid"></div>
+      </section>
+    </div>
+
+    <!-- My Tickets Digital Wallet -->
+    <section id="tickets-section" class="tickets-section">
+      <div class="section-head">
+        <h2>My Digital Tickets</h2>
+        <button id="back-to-movies" class="btn btn-ghost btn-sm" type="button">Browse More Movies</button>
+      </div>
+      <div id="tickets-container"></div>
+    </section>
+  </main>
+
+  <!-- Seat Selection & Checkout Modal -->
+  <div id="booking-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-movie-title">
+    <div class="booking-modal">
+      <div class="modal-header">
+        <div class="modal-header-left">
+          <img id="modal-poster-thumb" class="modal-poster-thumb" src="" alt="" style="display: none;" />
+          <div>
+            <span id="modal-movie-meta" class="pill pill-gold" style="margin-bottom: 8px;">IMAX 3D</span>
+            <h2 id="modal-movie-title" style="font-family: var(--font-display); font-size: 1.65rem;">Movie Title</h2>
+          </div>
+        </div>
+        <button id="close-booking-modal" class="modal-close" type="button" aria-label="Close booking dialog">✕</button>
+      </div>
+
+      <div class="booking-layout">
+        <div>
+          <div style="margin-bottom: 14px;">
+            <strong style="font-size: 0.85rem; color: var(--text-secondary); display: block; margin-bottom: 8px;">Select Show Date (Today, Tomorrow, Day After or Upcoming)</strong>
+            <div id="modal-date-pills" class="date-pills-row"></div>
+          </div>
+
+          <div style="margin-bottom: 12px;">
+            <strong style="font-size: 0.85rem; color: var(--text-secondary); display: block; margin-bottom: 8px;">Available Show Timings &amp; Seat Availability</strong>
+            <div id="modal-showtimes" class="booking-controls"></div>
+          </div>
+
+          <div class="theater-stage" id="theater-stage-3d">
+            <div id="cinema-3d-player" class="cinema-3d-player">
+              <div class="cinema-3d-hud">
+                <span class="cinema-tour-pill">
+                  <span class="cinema-live-dot" aria-hidden="true"></span>
+                  <span id="cinema-tour-status">AUTO-PLAYING • 3D TOUR</span>
+                </span>
+                <div class="cinema-3d-actions">
+                  <button type="button" class="cinema-cam-btn active" data-cam-mode="tour">Auto Tour</button>
+                  <button type="button" class="cinema-cam-btn" data-cam-mode="front">Front View</button>
+                  <button type="button" class="cinema-cam-btn" data-cam-mode="side">Side View</button>
+                  <button type="button" class="cinema-cam-btn" data-cam-mode="top">Top View</button>
+                  <button id="cinema-3d-rot-left" type="button" class="cinema-cam-btn" title="Rotate Camera Left">↺</button>
+                  <button id="cinema-3d-rot-right" type="button" class="cinema-cam-btn" title="Rotate Camera Right">↻</button>
+                  <button id="cinema-3d-zoom-out" type="button" class="cinema-cam-btn" title="Zoom Out Camera">−</button>
+                  <span id="cinema-3d-zoom-label" class="stage-zoom-label">100%</span>
+                  <button id="cinema-3d-zoom-in" type="button" class="cinema-cam-btn" title="Zoom In Camera">+</button>
+                  <button id="cinema-3d-reset" type="button" class="cinema-cam-btn" title="Reset Camera">Reset</button>
+                  <button id="cinema-tour-toggle" type="button" class="cinema-cam-btn">⏸ Pause</button>
+                </div>
+              </div>
+              <canvas id="cinema-3d-canvas" class="cinema-3d-canvas" aria-label="Interactive 3D animated cinema theatre seating preview"></canvas>
+              <div class="cinema-3d-progress-track" aria-hidden="true">
+                <div id="cinema-3d-progress" class="cinema-3d-progress"></div>
+              </div>
+              <div class="cinema-3d-caption">Interactive 3D Theatre • Drag to rotate, click any seat in the 3D view or seat map below</div>
+            </div>
+
+            <div class="stage-3d-controls" role="toolbar" aria-label="3D Cinema View Controls">
+              <div class="stage-ctrl-group">
+                <button id="seat-view-3d" class="stage-ctrl-btn active" type="button" title="Front 3D Stadium View">Front 3D</button>
+                <button id="seat-view-side" class="stage-ctrl-btn" type="button" title="Side 3D Angle">Side 3D</button>
+                <button id="seat-view-2d" class="stage-ctrl-btn" type="button" title="Top Overhead View">Top View</button>
+                <button id="seat-rot-left" class="stage-ctrl-btn" type="button" aria-label="Rotate seats left" title="Rotate Left">↺</button>
+                <button id="seat-rot-right" class="stage-ctrl-btn" type="button" aria-label="Rotate seats right" title="Rotate Right">↻</button>
+                <button id="seat-rot-reset" class="stage-ctrl-btn" type="button" title="Reset 3D Angle">Reset</button>
+              </div>
+              <div class="stage-ctrl-group">
+                <button id="seat-zoom-out" class="stage-ctrl-btn" type="button" aria-label="Zoom out seats" title="Zoom Out">−</button>
+                <span id="seat-zoom-label" class="stage-zoom-label">100%</span>
+                <button id="seat-zoom-in" class="stage-ctrl-btn" type="button" aria-label="Zoom in seats" title="Zoom In">+</button>
+              </div>
+            </div>
+
+            <div class="cinema-screen-wrap">
+              <div class="cinema-screen"></div>
+              <div class="cinema-screen-beam" aria-hidden="true"></div>
+            </div>
+            <p class="screen-caption">All Eyes This Way • Curved IMAX 3D Screen</p>
+
+            <div id="seat-stage-viewport" class="seat-stage-viewport">
+              <div id="seat-grid" class="seat-grid seat-grid-3d"></div>
+            </div>
+
+            <div id="seat-hover-info" class="seat-hover-info">Hover or tap any green seat to preview &amp; select in 3D</div>
+
+            <div class="seat-legend">
+              <span class="legend-item"><span class="legend-dot legend-dot-available"></span> Available (₹<span id="legend-std-price">320</span>)</span>
+              <span class="legend-item"><span class="legend-dot legend-dot-vip"></span> VIP Rows F–G (₹<span id="legend-vip-price">540</span>)</span>
+              <span class="legend-item"><span class="legend-dot legend-dot-selected"></span> Selected</span>
+              <span class="legend-item"><span class="legend-dot legend-dot-booked"></span> Booked</span>
+            </div>
+          </div>
+
+          <div class="snacks-section">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+              <strong style="font-size: 0.92rem;">Grab a Bite • Snacks & Beverages (Optional)</strong>
+              <span id="snacks-count-badge" class="pill pill-gold">0 items</span>
+            </div>
+            <div id="snacks-grid" class="snacks-grid"></div>
+          </div>
+        </div>
+
+        <aside class="summary-card">
+          <h3 style="font-family: var(--font-display); font-size: 1.15rem;">Booking Summary</h3>
+
+          <div class="field">
+            <label for="booking-theater-select">Select Theater</label>
+            <select id="booking-theater-select" class="date-input"></select>
+          </div>
+
+          <div class="field">
+            <label for="booking-date">Show Date</label>
+            <input id="booking-date" class="date-input" type="date" />
+          </div>
+
+          <div class="summary-row">
+            <span>Showtime</span>
+            <strong id="summary-showtime">—</strong>
+          </div>
+          <div class="summary-row">
+            <span>Selected Seats</span>
+            <strong id="summary-seats">None</strong>
+          </div>
+          <div class="summary-row">
+            <span>Tickets Subtotal</span>
+            <strong id="summary-subtotal">₹0</strong>
+          </div>
+          <div class="summary-row">
+            <span>Snacks & Drinks</span>
+            <strong id="summary-snacks">₹0</strong>
+          </div>
+          <div class="summary-row">
+            <span>Convenience Fee (₹30/seat)</span>
+            <strong id="summary-fee">₹0</strong>
+          </div>
+          <div class="summary-row">
+            <span>GST (3%)</span>
+            <strong id="summary-gst">₹0</strong>
+          </div>
+          <div class="summary-row summary-total">
+            <span>Total Payable</span>
+            <span id="summary-total">₹0</span>
+          </div>
+
+          <div class="payment-box" id="payment-box">
+            <div class="payment-title">
+              <span>Razorpay & UPI QR Checkout</span>
+              <span class="payment-secure-badge">Razorpay Secured</span>
+            </div>
+            <div class="payment-methods" role="tablist" aria-label="Payment Methods" style="grid-template-columns: repeat(5, 1fr);">
+              <button type="button" class="payment-method-btn active" data-pay-method="Razorpay">QR / Rzp</button>
+              <button type="button" class="payment-method-btn" data-pay-method="UPI">UPI</button>
+              <button type="button" class="payment-method-btn" data-pay-method="Card">Card</button>
+              <button type="button" class="payment-method-btn" data-pay-method="Net Banking">NetBank</button>
+              <button type="button" class="payment-method-btn" data-pay-method="Wallet">Wallet</button>
+            </div>
+            <div id="payment-fields" class="payment-fields"></div>
+          </div>
+
+          <div id="booking-auth-notice" class="alert-banner error" style="display: none;"></div>
+
+          <button id="confirm-booking-btn" type="button" class="btn btn-primary" disabled>
+            Pay & Issue E-Tickets
+          </button>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add New Movie Modal -->
+  <div id="add-movie-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="add-movie-title">
+    <div class="booking-modal add-movie-modal">
+      <div class="modal-header">
+        <div>
+          <span class="pill pill-gold" style="margin-bottom: 8px;">Theater Manager</span>
+          <h2 id="add-movie-title" style="font-family: var(--font-display); font-size: 1.5rem;">Add a New Movie</h2>
+        </div>
+        <button id="close-add-movie-modal" class="modal-close" type="button" aria-label="Close add movie dialog">✕</button>
+      </div>
+
+      <form id="add-movie-form" class="form-grid">
+        <div class="field">
+          <label for="new-movie-title">Movie Title *</label>
+          <div class="input-wrap">
+            <input id="new-movie-title" type="text" placeholder="e.g. Gladiator II" style="padding-left: 14px;" required />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field">
+            <label for="new-movie-genre">Genres (comma-separated)</label>
+            <div class="input-wrap">
+              <input id="new-movie-genre" type="text" placeholder="Action, Drama" style="padding-left: 14px;" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="new-movie-duration">Duration</label>
+            <div class="input-wrap">
+              <input id="new-movie-duration" type="text" placeholder="2h 20m" style="padding-left: 14px;" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field">
+            <label for="new-movie-language">Language & Format</label>
+            <div class="input-wrap">
+              <input id="new-movie-language" type="text" placeholder="English • IMAX" style="padding-left: 14px;" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="new-movie-price">Ticket Price (₹)</label>
+            <div class="input-wrap">
+              <input id="new-movie-price" type="number" min="50" max="5000" value="290" style="padding-left: 14px;" />
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="new-movie-poster">Poster Image URL (optional)</label>
+          <div class="input-wrap">
+            <input id="new-movie-poster" type="url" placeholder="https://..." style="padding-left: 14px;" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="new-movie-synopsis">Short Synopsis</label>
+          <div class="input-wrap">
+            <input id="new-movie-synopsis" type="text" placeholder="Describe the movie plot..." style="padding-left: 14px;" />
+          </div>
+        </div>
+
+        <button id="submit-add-movie-btn" type="submit" class="btn btn-primary">Add Movie & Show in Catalog</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../models/moviesCatalog.js"></script>
+  <script src="../models/dateModel.js"></script>
+  <script src="../models/apiModel.js"></script>
+  <script src="../models/appState.js"></script>
+  <script src="../views/uiHelpers.js"></script>
+  <script src="../views/pdfTicket.js"></script>
+  <script src="../views/catalogView.js"></script>
+  <script src="../views/cinema3dPreview.js"></script>
+  <script src="../views/bookingView.js"></script>
+  <script src="../views/walletView.js"></script>
+  <script src="../controllers/appController.js"></script>
+</body>
+</html>

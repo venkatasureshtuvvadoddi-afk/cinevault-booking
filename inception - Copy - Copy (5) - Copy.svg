@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+       <stop offset="0%" stop-color="#020617"/>
+       <stop offset="50%" stop-color="#1e3a8a"/>
+       <stop offset="100%" stop-color="#38bdf8"/>
+     </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="70%">
+      <stop offset="40%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.62"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+     <rect x="60" y="90" width="90" height="320" fill="#0f172a" opacity="0.85"/>
+     <rect x="170" y="60" width="110" height="360" fill="#0f172a" opacity="0.85"/>
+     <rect x="315" y="70" width="105" height="350" fill="#0f172a" opacity="0.85"/>
+     <rect x="445" y="100" width="95" height="310" fill="#0f172a" opacity="0.85"/>
+     <polygon points="300,375 340,465 305,530 295,530 260,465" fill="#e2e8f0" opacity="0.92"/>
+     <rect x="296" y="340" width="8" height="45" fill="#e2e8f0"/>
+     <ellipse cx="300" cy="540" rx="120" ry="18" fill="none" stroke="#38bdf8" stroke-width="3" opacity="0.8"/>
+     <path d="M0 640 L600 640 L600 900 L0 900 Z" fill="#020617"/>
+  <rect width="600" height="900" fill="url(#vignette)"/>
+</svg>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — IMOVIES Premiere Cinema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../public/css/styles.css" />
+</head>
+<body class="auth-page">
+  <div class="ambient-bg"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <path d="M7 4v16M17 4v16M2 12h20" />
+          </svg>
+        </span>
+        <span>I<em>MOVIES</em></span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-ghost btn-sm">Browse Movies</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Join Premiere</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-shell">
+    <section class="auth-showcase">
+      <div class="showcase-top">
+        <div class="eyebrow-badge">IMAX Laser • Dolby Atmos</div>
+        <h2 class="showcase-title">Your Front-Row Seat to <span>Cinema Magic</span></h2>
+        <p class="showcase-copy">
+          Sign in to unlock instant seat selection, VIP Velvet Lounge upgrades, and contactless digital QR tickets.
+        </p>
+      </div>
+
+      <div class="showcase-posters">
+        <div class="mini-poster" style="background: linear-gradient(135deg, #042f2e 0%, #0284c7 52%, #22d3ee 100%);">
+          <img class="poster-img" src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg" onerror="this.src='../public/posters/avatar-way-of-water.svg'" alt="Avatar poster" />
+          <span class="tag">★ 8.1 IMAX</span>
+          <div>
+            <h4>Avatar 2</h4>
+            <p>IMAX 3D • ₹360</p>
+          </div>
+        </div>
+        <div class="mini-poster" style="background: linear-gradient(135deg, #3b0712 0%, #dc2626 48%, #facc15 100%);">
+          <img class="poster-img" src="https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg" onerror="this.src='../public/posters/deadpool-and-wolverine.svg'" alt="Deadpool & Wolverine poster" />
+          <span class="tag">★ 8.1 IMAX</span>
+          <div>
+            <h4>Deadpool & Wolverine</h4>
+            <p>IMAX 3D • ₹310</p>
+          </div>
+        </div>
+        <div class="mini-poster" style="background: linear-gradient(135deg, #09090b 0%, #581c87 50%, #ef4444 100%);">
+          <img class="poster-img" src="https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg" onerror="this.src='../public/posters/john-wick-4.svg'" alt="John Wick 4 poster" />
+          <span class="tag">★ 8.4 IMAX</span>
+          <div>
+            <h4>John Wick 4</h4>
+            <p>IMAX 2D • ₹300</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-perks">
+        <div class="perk-item">
+          <strong>Instant E-Tickets</strong>
+          <span>Zero box-office queues</span>
+        </div>
+        <div class="perk-item">
+          <strong>Live Seat Map</strong>
+          <span>Pick your exact angle</span>
+        </div>
+        <div class="perk-item">
+          <strong>Free Cancellation</strong>
+          <span>Up to 2 hrs pre-show</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-card">
+      <div class="auth-tabs">
+        <a href="login.html" class="auth-tab active">Sign In</a>
+        <a href="register.html" class="auth-tab">Create Account</a>
+      </div>
+
+      <div class="auth-header">
+        <h1>Welcome back</h1>
+        <p>Enter your credentials to access your tickets and reserve seats.</p>
+      </div>
+
+      <div id="auth-alert" class="alert-banner" role="alert"></div>
+
+      <form id="login-form" class="form-grid" novalidate>
+        <div class="field">
+          <label for="login-email">Email Address</label>
+          <div class="input-wrap">
+            <span class="input-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 6L2 7" />
+              </svg>
+            </span>
+            <input id="login-email" type="email" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="login-password">Password</label>
+          <div class="input-wrap">
+            <span class="input-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+            </span>
+            <input id="login-password" type="password" placeholder="Enter your password" autocomplete="current-password" required />
+            <button type="button" class="toggle-password" data-toggle-password="login-password" aria-label="Show password">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-options">
+          <label class="checkbox-label">
+            <input type="checkbox" checked />
+            <span>Keep me signed in</span>
+          </label>
+          <a href="register.html">New here?</a>
+        </div>
+
+        <button id="login-submit" type="submit" class="btn btn-primary">
+          Sign In to IMOVIES
+        </button>
+      </form>
+
+      <div class="auth-divider">or try right away</div>
+
+      <button id="demo-login-btn" type="button" class="btn btn-ghost" style="width: 100%;">
+        Instant Demo Member Sign-In
+      </button>
+
+      <p class="auth-footer-note">
+        Don't have an IMOVIES pass yet? <a href="register.html">Register in 30 seconds</a>
+      </p>
+    </section>
+  </main>
+
+  <script src="../models/apiModel.js"></script>
+  <script src="../views/authView.js"></script>
+  <script src="../controllers/authController.js"></script>
+</body>
+</html>

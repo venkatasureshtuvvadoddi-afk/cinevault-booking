@@ -1,0 +1,1808 @@
+{
+  "movies": [
+    {
+      "id": "love-and-war",
+      "title": "LOVE AND WAR",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "ACTION/DRAMA"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 30m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "HINDI/TELUGU",
+      "releaseYear": 2026,
+      "price": 250,
+      "vipPrice": 430,
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZLTNlEvJFSozi3AK_eqFkKVE1h_p6kUu_fRSb0W9-Ng&s=10",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "love-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "love-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "love-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "love-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "love-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "love-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "josephine",
+      "title": "Josephine",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "CRIME"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 50m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU/ENGLISH",
+      "releaseYear": 2026,
+      "price": 300,
+      "vipPrice": 480,
+      "posterUrl": "data:image/jpeg;base64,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",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "jose-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "jose-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "jose-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "jose-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "jose-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "jose-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "avengers",
+      "title": "Avengers",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "ADVENTURE"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 30m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU/ENGLISH",
+      "releaseYear": 2026,
+      "price": 300,
+      "vipPrice": 480,
+      "posterUrl": "https://i.ytimg.com/vi/X1aFkAkFASk/maxresdefault.jpg",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "aven-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "aven-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "aven-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "aven-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "aven-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "aven-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "spirit",
+      "title": "spirit",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "ACTION"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 50m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU",
+      "releaseYear": 2026,
+      "price": 150,
+      "vipPrice": 330,
+      "posterUrl": "data:image/jpeg;base64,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",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "spir-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "spir-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "spir-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "spir-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "spir-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "spir-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "iedupu-kagitham",
+      "title": "iedupu kagitham",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "ACTION"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 30m",
+      "rating": "9.0",
+      "certificate": "UA",
+      "language": "TELUGU",
+      "releaseYear": 2026,
+      "price": 250,
+      "vipPrice": 430,
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTliNmUwM2MtMjIzYi00NzYzLThjM2MtNDQ1OGI1MmZlYjkzXkEyXkFqcGc@._V1_.jpg",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "iedu-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "iedu-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "iedu-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "iedu-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "iedu-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "iedu-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "varanasi",
+      "title": "VARANASI",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "ACTION/ADVENTURE"
+      ],
+      "isImaxEnglish": false,
+      "duration": "3h",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU",
+      "releaseYear": 2026,
+      "price": 280,
+      "vipPrice": 460,
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7NbBFyNTaUnFGFVzml8vgrRf4Hn_ElhUlUERrLYzsQ&s=10",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "UP COMMING",
+      "showtimes": [
+        {
+          "id": "vara-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "vara-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "vara-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "vara-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "vara-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "vara-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "bhogi",
+      "title": "BHOGI",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "ACTION/DRAMA"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 34m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU",
+      "releaseYear": 2026,
+      "price": 230,
+      "vipPrice": 410,
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr6uf9TabMvKgxb8PPkarcr1JPLW5uXj0zvOH9q9GOtg&s=10",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "bhog-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "bhog-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "bhog-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "bhog-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "bhog-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "bhog-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "vrushakarma",
+      "title": "VRUSHAKARMA",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "FANTASY/ADVENTURE"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 45m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU/ENGLISH",
+      "releaseYear": 2026,
+      "price": 290,
+      "vipPrice": 470,
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpZ2xLK6Wrx9hc07BQm5H1omd6ZufU5tj254VhSe-Ryg&s=10",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "vrus-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "vrus-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "vrus-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "vrus-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "vrus-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "vrus-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "om",
+      "title": "OM",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "ADVENTURE"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 58m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU",
+      "releaseYear": 2026,
+      "price": 240,
+      "vipPrice": 420,
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4NtsQk4GYQ78Gh29zD_XJrbE6fTkFQt2vT1nVGhCqvg&s=10",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "om-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "om-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "om-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "om-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "om-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "om-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "ramayanam",
+      "title": "RAMAYANAM",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "DRAMA/FANTASY"
+      ],
+      "isImaxEnglish": false,
+      "duration": "3h 15m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU",
+      "releaseYear": 2026,
+      "price": 250,
+      "vipPrice": 430,
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmOE5sQl2OQo0vFtzACgEAFHH-1AGNiBjv1oAPFCbAL_DEZhL5xQsllwA&s=10",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "rama-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "rama-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "rama-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "rama-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "rama-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "rama-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "ranabaali",
+      "title": "RANABAALI",
+      "tagline": "Now showing in IMOVIES theaters.",
+      "genre": [
+        "ACTION"
+      ],
+      "isImaxEnglish": false,
+      "duration": "2h 50m",
+      "rating": "8.5",
+      "certificate": "UA",
+      "language": "TELUGU",
+      "releaseYear": 2026,
+      "price": 300,
+      "vipPrice": 480,
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDBmY2M5ODAtOTU0Yi00MTY5LTk2MGQtZDc1Mjg4MWEzNjkzXkEyXkFqcGc@._V1_.jpg",
+      "fallbackPoster": "",
+      "accent": "#ff2e63",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "director": "Featured Director",
+      "cast": [],
+      "synopsis": "Experience this feature presentation on our IMAX and Dolby Atmos screens.",
+      "showtimes": [
+        {
+          "id": "rana-1",
+          "time": "11:30 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "rana-2",
+          "time": "03:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "rana-3",
+          "time": "08:00 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "rana-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "rana-2": [
+          "D4",
+          "D5",
+          "E5"
+        ],
+        "rana-3": [
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "inception",
+      "title": "Inception",
+      "wikiTitle": "Inception",
+      "tagline": "Your mind is the scene of the crime.",
+      "genre": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "isImaxEnglish": true,
+      "duration": "2h 28m",
+      "rating": "8.8",
+      "certificate": "UA",
+      "language": "English • IMAX Laser",
+      "releaseYear": 2025,
+      "price": 320,
+      "vipPrice": 530,
+      "accent": "#38bdf8",
+      "posterUrl": "posters/inception.svg",
+      "fallbackPoster": "posters/inception.svg",
+      "posterGradient": "linear-gradient(135deg, #020617 0%, #1e3a8a 50%, #38bdf8 100%)",
+      "director": "Christopher Nolan",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Tom Hardy"
+      ],
+      "synopsis": "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into a CEO's mind.",
+      "showtimes": [
+        {
+          "id": "inc-1",
+          "time": "10:15 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "inc-2",
+          "time": "02:45 PM",
+          "screen": "Dolby Atmos • Screen 2",
+          "format": "2D"
+        },
+        {
+          "id": "inc-3",
+          "time": "07:45 PM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        }
+      ],
+      "occupiedByShowtime": {
+        "inc-1": [
+          "B5",
+          "B6",
+          "C5"
+        ],
+        "inc-2": [
+          "D4",
+          "D5",
+          "E6"
+        ],
+        "inc-3": [
+          "D5",
+          "D6",
+          "F5",
+          "F6"
+        ]
+      }
+    },
+    {
+      "id": "avatar-way-of-water",
+      "title": "Avatar: The Way of Water",
+      "wikiTitle": "Avatar: The Way of Water",
+      "tagline": "Return to Pandora.",
+      "genre": [
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "isImaxEnglish": true,
+      "duration": "3h 12m",
+      "rating": "8.1",
+      "certificate": "UA",
+      "language": "English • IMAX 3D",
+      "releaseYear": 2025,
+      "price": 360,
+      "vipPrice": 590,
+      "accent": "#22d3ee",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      "fallbackPoster": "posters/avatar-way-of-water.svg",
+      "posterGradient": "linear-gradient(135deg, #042f2e 0%, #0284c7 52%, #22d3ee 100%)",
+      "director": "James Cameron",
+      "cast": [
+        "Sam Worthington",
+        "Zoe Saldaña",
+        "Sigourney Weaver"
+      ],
+      "synopsis": "Jake Sully lives with his newfound family on Pandora until a familiar threat returns to finish what was previously started.",
+      "showtimes": [
+        {
+          "id": "av2-1",
+          "time": "10:15 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX 3D"
+        },
+        {
+          "id": "av2-2",
+          "time": "02:30 PM",
+          "screen": "RealD 3D • Screen 2",
+          "format": "3D"
+        },
+        {
+          "id": "av2-3",
+          "time": "07:15 PM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX 3D"
+        }
+      ],
+      "occupiedByShowtime": {
+        "av2-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "av2-2": [
+          "D6",
+          "D7",
+          "E6"
+        ],
+        "av2-3": [
+          "D4",
+          "D5",
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "kalki-2898-ad",
+      "title": "Kalki 2898 AD",
+      "wikiTitle": "Kalki 2898 AD",
+      "tagline": "A new era awaits.",
+      "genre": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "isImaxEnglish": false,
+      "duration": "3h 01m",
+      "rating": "8.4",
+      "certificate": "UA",
+      "language": "Telugu / Hindi / English • IMAX 3D",
+      "releaseYear": 2025,
+      "price": 290,
+      "vipPrice": 480,
+      "accent": "#a855f7",
+      "posterUrl": "posters/kalki-2898-ad.svg",
+      "fallbackPoster": "posters/kalki-2898-ad.svg",
+      "posterGradient": "linear-gradient(135deg, #1b1035 0%, #7c2d12 48%, #f5b742 100%)",
+      "director": "Nag Ashwin",
+      "cast": [
+        "Prabhas",
+        "Amitabh Bachchan",
+        "Deepika Padukone",
+        "Kamal Haasan"
+      ],
+      "synopsis": "In a dystopian future, an ancient prophecy awakens as a bounty hunter and immortal warriors collide over the fate of humanity.",
+      "showtimes": [
+        {
+          "id": "kk-1",
+          "time": "11:00 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX 3D"
+        },
+        {
+          "id": "kk-2",
+          "time": "03:30 PM",
+          "screen": "Dolby Atmos • Screen 2",
+          "format": "2D"
+        },
+        {
+          "id": "kk-3",
+          "time": "08:15 PM",
+          "screen": "Gold Recliner • Screen 5",
+          "format": "VIP"
+        }
+      ],
+      "occupiedByShowtime": {
+        "kk-1": [
+          "C5",
+          "C6",
+          "D5",
+          "D6"
+        ],
+        "kk-2": [
+          "D4",
+          "D5",
+          "E5",
+          "E6"
+        ],
+        "kk-3": [
+          "F4",
+          "F5",
+          "G5",
+          "G6"
+        ]
+      }
+    },
+    {
+      "id": "pushpa-2-the-rule",
+      "title": "Pushpa 2: The Rule",
+      "wikiTitle": "Pushpa 2: The Rule",
+      "tagline": "The rule begins now.",
+      "genre": [
+        "Action",
+        "Drama"
+      ],
+      "isImaxEnglish": false,
+      "duration": "3h 20m",
+      "rating": "8.2",
+      "certificate": "UA",
+      "language": "Telugu / Hindi • Dolby Atmos",
+      "releaseYear": 2025,
+      "price": 280,
+      "vipPrice": 450,
+      "accent": "#ef4444",
+      "posterUrl": "posters/pushpa-2-the-rule.svg",
+      "fallbackPoster": "posters/pushpa-2-the-rule.svg",
+      "posterGradient": "linear-gradient(135deg, #2d0909 0%, #b91c1c 50%, #fb923c 100%)",
+      "director": "Sukumar",
+      "cast": [
+        "Allu Arjun",
+        "Rashmika Mandanna",
+        "Fahadh Faasil"
+      ],
+      "synopsis": "Pushpa Raj expands his red sandalwood syndicate across international borders while facing an uncompromising rival.",
+      "showtimes": [
+        {
+          "id": "p2-1",
+          "time": "10:15 AM",
+          "screen": "Dolby Atmos • Screen 2",
+          "format": "2D"
+        },
+        {
+          "id": "p2-2",
+          "time": "02:45 PM",
+          "screen": "4DX Motion • Screen 6",
+          "format": "4DX"
+        },
+        {
+          "id": "p2-3",
+          "time": "07:30 PM",
+          "screen": "Dolby Atmos • Screen 2",
+          "format": "2D"
+        }
+      ],
+      "occupiedByShowtime": {
+        "p2-1": [
+          "C4",
+          "C5",
+          "D4"
+        ],
+        "p2-2": [
+          "D5",
+          "D6",
+          "E5",
+          "E6"
+        ],
+        "p2-3": [
+          "C6",
+          "C7",
+          "F4",
+          "F5",
+          "G5"
+        ]
+      }
+    },
+    {
+      "id": "rrr",
+      "title": "RRR",
+      "wikiTitle": "RRR (film)",
+      "tagline": "Rise, Roar, Revolt.",
+      "genre": [
+        "Action",
+        "Drama"
+      ],
+      "isImaxEnglish": false,
+      "duration": "3h 02m",
+      "rating": "8.8",
+      "certificate": "UA",
+      "language": "Telugu / Hindi / English • Dolby Atmos",
+      "releaseYear": 2025,
+      "price": 250,
+      "vipPrice": 420,
+      "accent": "#fb923c",
+      "posterUrl": "posters/rrr.svg",
+      "fallbackPoster": "posters/rrr.svg",
+      "posterGradient": "linear-gradient(135deg, #071926 0%, #0369a1 45%, #ef4444 100%)",
+      "director": "S. S. Rajamouli",
+      "cast": [
+        "N. T. Rama Rao Jr.",
+        "Ram Charan",
+        "Alia Bhatt"
+      ],
+      "synopsis": "Two legendary revolutionaries forge an unstoppable bond of brotherhood as they fight against colonial rule in 1920s India.",
+      "showtimes": [
+        {
+          "id": "rrr-1",
+          "time": "10:45 AM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "rrr-2",
+          "time": "03:15 PM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "rrr-3",
+          "time": "08:00 PM",
+          "screen": "4DX Motion • Screen 6",
+          "format": "4DX"
+        }
+      ],
+      "occupiedByShowtime": {
+        "rrr-1": [
+          "C4",
+          "C5",
+          "D5"
+        ],
+        "rrr-2": [
+          "D4",
+          "D5",
+          "D6",
+          "E5"
+        ],
+        "rrr-3": [
+          "E3",
+          "E4",
+          "F5",
+          "F6"
+        ]
+      }
+    },
+    {
+      "id": "spider-man-spider-verse",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "wikiTitle": "Spider-Man: Across the Spider-Verse",
+      "tagline": "It's how you wear the mask that matters.",
+      "genre": [
+        "Animation",
+        "Action"
+      ],
+      "isImaxEnglish": true,
+      "duration": "2h 20m",
+      "rating": "8.6",
+      "certificate": "U",
+      "language": "English • IMAX 3D",
+      "releaseYear": 2025,
+      "price": 280,
+      "vipPrice": 460,
+      "accent": "#ec4899",
+      "posterUrl": "posters/spider-man-spider-verse.svg",
+      "fallbackPoster": "posters/spider-man-spider-verse.svg",
+      "posterGradient": "linear-gradient(135deg, #1e1b4b 0%, #be185d 50%, #06b6d4 100%)",
+      "director": "Joaquim Dos Santos",
+      "cast": [
+        "Shameik Moore",
+        "Hailee Steinfeld",
+        "Oscar Isaac"
+      ],
+      "synopsis": "Miles Morales catapults across the Multiverse, encountering a team of Spider-People charged with protecting its very existence.",
+      "showtimes": [
+        {
+          "id": "sm-1",
+          "time": "10:00 AM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX 3D"
+        },
+        {
+          "id": "sm-2",
+          "time": "01:45 PM",
+          "screen": "Dolby Atmos • Screen 2",
+          "format": "2D"
+        },
+        {
+          "id": "sm-3",
+          "time": "05:30 PM",
+          "screen": "RealD 3D • Screen 4",
+          "format": "3D"
+        }
+      ],
+      "occupiedByShowtime": {
+        "sm-1": [
+          "B4",
+          "B5",
+          "C5"
+        ],
+        "sm-2": [
+          "D5",
+          "D6",
+          "E6"
+        ],
+        "sm-3": [
+          "A5",
+          "A6",
+          "F4",
+          "F5"
+        ]
+      }
+    },
+    {
+      "id": "john-wick-4",
+      "title": "John Wick: Chapter 4",
+      "wikiTitle": "John Wick: Chapter 4",
+      "tagline": "No way back, one way out.",
+      "genre": [
+        "Action",
+        "Thriller"
+      ],
+      "isImaxEnglish": true,
+      "duration": "2h 49m",
+      "rating": "8.4",
+      "certificate": "A",
+      "language": "English • IMAX 2D",
+      "releaseYear": 2025,
+      "price": 300,
+      "vipPrice": 490,
+      "accent": "#c084fc",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
+      "fallbackPoster": "posters/john-wick-4.svg",
+      "posterGradient": "linear-gradient(135deg, #09090b 0%, #581c87 50%, #ef4444 100%)",
+      "director": "Chad Stahelski",
+      "cast": [
+        "Keanu Reeves",
+        "Donnie Yen",
+        "Bill Skarsgård"
+      ],
+      "synopsis": "John Wick uncovers a path to defeating The High Table, but first he must face a deadly new enemy with alliances across the globe.",
+      "showtimes": [
+        {
+          "id": "jw4-1",
+          "time": "01:00 PM",
+          "screen": "IMAX Laser • Screen 1",
+          "format": "IMAX"
+        },
+        {
+          "id": "jw4-2",
+          "time": "05:30 PM",
+          "screen": "4DX Motion • Screen 6",
+          "format": "4DX"
+        },
+        {
+          "id": "jw4-3",
+          "time": "09:45 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        }
+      ],
+      "occupiedByShowtime": {
+        "jw4-1": [
+          "C3",
+          "C4",
+          "D4"
+        ],
+        "jw4-2": [
+          "D5",
+          "D6",
+          "E5",
+          "E6"
+        ],
+        "jw4-3": [
+          "E4",
+          "E5",
+          "F5",
+          "F6"
+        ]
+      }
+    },
+    {
+      "id": "inside-out-2",
+      "title": "Inside Out 2",
+      "wikiTitle": "Inside Out 2",
+      "tagline": "Make room for new emotions.",
+      "genre": [
+        "Animation",
+        "Comedy"
+      ],
+      "isImaxEnglish": false,
+      "duration": "1h 36m",
+      "rating": "8.0",
+      "certificate": "U",
+      "language": "English • 2D",
+      "releaseYear": 2025,
+      "price": 220,
+      "vipPrice": 390,
+      "accent": "#8b5cf6",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+      "fallbackPoster": "posters/inside-out-2.svg",
+      "posterGradient": "linear-gradient(135deg, #312e81 0%, #7c3aed 45%, #fb923c 100%)",
+      "director": "Kelsey Mann",
+      "cast": [
+        "Amy Poehler",
+        "Maya Hawke",
+        "Phyllis Smith"
+      ],
+      "synopsis": "Joy, Sadness, Anger, Fear and Disgust aren't sure how to feel when Anxiety, Envy, Ennui and Embarrassment move into Headquarters.",
+      "showtimes": [
+        {
+          "id": "io2-1",
+          "time": "09:45 AM",
+          "screen": "Signature • Screen 4",
+          "format": "2D"
+        },
+        {
+          "id": "io2-2",
+          "time": "01:15 PM",
+          "screen": "Dolby Atmos • Screen 3",
+          "format": "2D"
+        },
+        {
+          "id": "io2-3",
+          "time": "04:45 PM",
+          "screen": "Signature • Screen 4",
+          "format": "2D"
+        }
+      ],
+      "occupiedByShowtime": {
+        "io2-1": [
+          "B5",
+          "B6"
+        ],
+        "io2-2": [
+          "D4",
+          "D5",
+          "E4"
+        ],
+        "io2-3": [
+          "C4",
+          "C5",
+          "F5"
+        ]
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_6b3fbbd8cde6",
+      "name": "Alex Mercer",
+      "email": "alex.mercer@cinevault.io",
+      "phone": "+1 (555) 234-8910",
+      "tier": "Premiere Member",
+      "passwordHash": "dd45c2bde9f1f97207a89269e5ec1fda:b75c58357654a8db2f8dc9da4e62e495da2f905f62a8a6b7d7276e91ed7be78e94f47775c4391dd331d03e20252789146935622944daacd2ed97d26956ea3801",
+      "createdAt": "2026-12-14T05:08:33.833Z"
+    },
+    {
+      "id": "usr_bd0c9afe9f2e",
+      "name": "venkata suresh",
+      "email": "suresh@gmail.com",
+      "phone": "9391183342",
+      "tier": "Premiere Member",
+      "passwordHash": "1e222cdf5cf4407a912c402d3f213409:1390ff009567a6f6de4e2a4b6de5e406ba0a25d7f5ac43580625c9fab21df6aa675b78b77e8564234990e017d270818aa751cfa7da2c084abc07b9281c2529de",
+      "createdAt": "2026-12-14T05:11:41.390Z"
+    },
+    {
+      "id": "usr_45fc4bc0d901",
+      "name": "yemesh",
+      "email": "yemesh123@gmail.com",
+      "phone": "+91 8096965563",
+      "phoneVerified": true,
+      "tier": "Premiere Member",
+      "passwordHash": "d6d0904a5fac42213b31e7222050d295:b521127e05f17d25beeb96c23cbb4d805299c0b172292b3dce08ef82c18a6206f6fa6591e8e46f23cd7b08ef278a963e3eea858c9c787cbe7900d54aad42fce9",
+      "createdAt": "2026-12-15T04:36:40.846Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_d73aee960e",
+      "confirmationCode": "IMV-A6AF8F",
+      "transactionId": "TXN-63D02C00",
+      "userId": "usr_bd0c9afe9f2e",
+      "userName": "venkata suresh",
+      "movieId": "dune-part-two",
+      "movieTitle": "Dune: Part Two",
+      "posterUrl": "posters/dune-part-two.svg",
+      "fallbackPoster": "posters/dune-part-two.svg",
+      "posterGradient": "linear-gradient(135deg, #2b1605 0%, #b45309 50%, #f59e0b 100%)",
+      "showtimeId": "dp2-1",
+      "showtimeLabel": "10:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX 2D",
+      "date": "2026-12-14",
+      "seats": [
+        "F5"
+      ],
+      "ticketSubtotal": 540,
+      "convenienceFee": 30,
+      "totalAmount": 570,
+      "currency": "INR",
+      "paymentMethod": "UPI",
+      "paymentSummary": "UPI (PhonePe) • 7386874670@ybl",
+      "status": "confirmed",
+      "createdAt": "2026-12-14T06:20:05.513Z"
+    },
+    {
+      "id": "bk_07ae560969",
+      "confirmationCode": "IMV-D08761",
+      "transactionId": "pay_qn2802htc",
+      "razorpayOrderId": "order_634e327f37aaa2",
+      "gateway": "Razorpay",
+      "userId": "usr_bd0c9afe9f2e",
+      "userName": "venkata suresh",
+      "userPhone": "9391183342",
+      "movieId": "dune-part-two",
+      "movieTitle": "Dune: Part Two",
+      "posterUrl": "posters/dune-part-two.svg",
+      "fallbackPoster": "posters/dune-part-two.svg",
+      "posterGradient": "linear-gradient(135deg, #2b1605 0%, #b45309 50%, #f59e0b 100%)",
+      "theaterId": "pvr-icon-phoenix",
+      "theaterName": "PVR ICON: Phoenix Marketcity",
+      "showtimeId": "dp2-1",
+      "showtimeLabel": "10:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX 2D",
+      "date": "2026-12-14",
+      "seats": [
+        "F4"
+      ],
+      "snacks": [
+        {
+          "id": "snk-cheese-caramel",
+          "name": "Caramel & Cheese Tub",
+          "price": 240,
+          "qty": 1,
+          "lineTotal": 240
+        }
+      ],
+      "ticketSubtotal": 540,
+      "snacksSubtotal": 240,
+      "convenienceFee": 30,
+      "gstRate": 3,
+      "gstAmount": 24.3,
+      "totalAmount": 834.3,
+      "currency": "INR",
+      "paymentMethod": "Razorpay",
+      "paymentSummary": "Razorpay PhonePe QR Scan",
+      "qrPayload": "IMOVIES|IMV-D08761|Dune: Part Two|PVR ICON: Phoenix Marketcity|F4|2026-12-14|10:30 AM|INR:834.3",
+      "status": "confirmed",
+      "createdAt": "2026-12-14T08:30:17.646Z"
+    },
+    {
+      "id": "bk_166bdcc5a8",
+      "confirmationCode": "IMV-67B982",
+      "transactionId": "pay_vin8h9ewl",
+      "razorpayOrderId": "order_dcc2ab29ae7141",
+      "gateway": "Razorpay",
+      "userId": "usr_bd0c9afe9f2e",
+      "userName": "venkata suresh",
+      "userPhone": "9391183342",
+      "movieId": "varanasi",
+      "movieTitle": "VARANASI",
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ7NbBFyNTaUnFGFVzml8vgrRf4Hn_ElhUlUERrLYzsQ&s=10",
+      "fallbackPoster": "",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "theaterId": "pvr-icon-phoenix",
+      "theaterName": "PVR ICON: Phoenix Marketcity",
+      "showtimeId": "vara-1",
+      "showtimeLabel": "11:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX",
+      "date": "2026-12-14",
+      "seats": [
+        "G5"
+      ],
+      "snacks": [],
+      "ticketSubtotal": 460,
+      "snacksSubtotal": 0,
+      "convenienceFee": 30,
+      "gstRate": 3,
+      "gstAmount": 14.7,
+      "totalAmount": 504.7,
+      "currency": "INR",
+      "paymentMethod": "Razorpay",
+      "paymentSummary": "Razorpay PhonePe QR Scan",
+      "qrPayload": "IMOVIES|IMV-67B982|VARANASI|PVR ICON: Phoenix Marketcity|G5|2026-12-14|11:30 AM|INR:504.7",
+      "status": "confirmed",
+      "createdAt": "2026-12-14T14:02:15.546Z"
+    },
+    {
+      "id": "bk_66100ab4f9",
+      "confirmationCode": "IMV-C0E153",
+      "transactionId": "pay_p516ylp8t",
+      "razorpayOrderId": "order_982f55e4e488fd",
+      "gateway": "Razorpay",
+      "userId": "usr_bd0c9afe9f2e",
+      "userName": "venkata suresh",
+      "userPhone": "9391183342",
+      "movieId": "om",
+      "movieTitle": "OM",
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4NtsQk4GYQ78Gh29zD_XJrbE6fTkFQt2vT1nVGhCqvg&s=10",
+      "fallbackPoster": "",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "theaterId": "amb-cinemas",
+      "theaterName": "AMB Cinemas: Gachibowli",
+      "showtimeId": "om-1",
+      "showtimeLabel": "11:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX",
+      "date": "2026-12-15",
+      "seats": [
+        "F5"
+      ],
+      "snacks": [
+        {
+          "id": "snk-cold-coffee-combo",
+          "name": "Pepsi & Fries Combo",
+          "price": 220,
+          "qty": 1,
+          "lineTotal": 220
+        }
+      ],
+      "ticketSubtotal": 420,
+      "snacksSubtotal": 220,
+      "convenienceFee": 30,
+      "gstRate": 3,
+      "gstAmount": 20.1,
+      "totalAmount": 690.1,
+      "currency": "INR",
+      "paymentMethod": "Net Banking",
+      "paymentSummary": "Razorpay NetBanking • State Bank of India",
+      "qrPayload": "IMOVIES|IMV-C0E153|OM|AMB Cinemas: Gachibowli|F5|2026-12-15|11:30 AM|INR:690.1",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T02:13:47.663Z"
+    },
+    {
+      "id": "bk_35098aad96",
+      "confirmationCode": "IMV-AEA014",
+      "transactionId": "pay_idrmyrtow",
+      "razorpayOrderId": "order_1c4af9addde9e7",
+      "gateway": "Razorpay",
+      "userId": "usr_45fc4bc0d901",
+      "userName": "yemesh",
+      "userPhone": "+91 8096965563",
+      "movieId": "iedupu-kagitham",
+      "movieTitle": "iedupu kagitham",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTliNmUwM2MtMjIzYi00NzYzLThjM2MtNDQ1OGI1MmZlYjkzXkEyXkFqcGc@._V1_.jpg",
+      "fallbackPoster": "",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "theaterId": "pvr-icon-phoenix",
+      "theaterName": "PVR ICON: Phoenix Marketcity",
+      "showtimeId": "iedu-1",
+      "showtimeLabel": "11:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX",
+      "date": "2026-12-15",
+      "seats": [
+        "F4"
+      ],
+      "snacks": [
+        {
+          "id": "snk-cold-coffee-combo",
+          "name": "Pepsi & Fries Combo",
+          "price": 220,
+          "qty": 1,
+          "lineTotal": 220
+        }
+      ],
+      "ticketSubtotal": 430,
+      "snacksSubtotal": 220,
+      "convenienceFee": 30,
+      "gstRate": 3,
+      "gstAmount": 20.4,
+      "totalAmount": 700.4,
+      "currency": "INR",
+      "paymentMethod": "UPI",
+      "paymentSummary": "Razorpay UPI (PhonePe) • aarav@ybl",
+      "qrPayload": "IMOVIES|IMV-AEA014|iedupu kagitham|PVR ICON: Phoenix Marketcity|F4|2026-12-15|11:30 AM|INR:700.4",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T04:42:44.415Z"
+    },
+    {
+      "id": "bk_eeff1567f8",
+      "confirmationCode": "IMV-BB4220",
+      "transactionId": "pay_dmpgf7vl5",
+      "razorpayOrderId": "order_801b33748f0415",
+      "gateway": "Razorpay",
+      "userId": "usr_45fc4bc0d901",
+      "userName": "yemesh",
+      "userPhone": "+91 8096965563",
+      "movieId": "bhogi",
+      "movieTitle": "BHOGI",
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr6uf9TabMvKgxb8PPkarcr1JPLW5uXj0zvOH9q9GOtg&s=10",
+      "fallbackPoster": "",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "theaterId": "pvr-icon-phoenix",
+      "theaterName": "PVR ICON: Phoenix Marketcity",
+      "showtimeId": "bhog-1",
+      "showtimeLabel": "11:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX",
+      "date": "2026-12-17",
+      "seats": [
+        "C2"
+      ],
+      "snacks": [
+        {
+          "id": "snk-salted-popcorn",
+          "name": "Large Salted Popcorn",
+          "price": 180,
+          "qty": 1,
+          "lineTotal": 180
+        },
+        {
+          "id": "snk-cold-coffee-combo",
+          "name": "Pepsi & Fries Combo",
+          "price": 220,
+          "qty": 1,
+          "lineTotal": 220
+        }
+      ],
+      "ticketSubtotal": 230,
+      "snacksSubtotal": 400,
+      "convenienceFee": 30,
+      "gstRate": 3,
+      "gstAmount": 19.8,
+      "totalAmount": 679.8,
+      "currency": "INR",
+      "paymentMethod": "Card",
+      "paymentSummary": "Razorpay Card •••• 4242",
+      "qrPayload": "IMOVIES|IMV-BB4220|BHOGI|PVR ICON: Phoenix Marketcity|C2|2026-12-17|11:30 AM|INR:679.8",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T04:51:42.322Z"
+    },
+    {
+      "id": "bk_220acca564",
+      "confirmationCode": "IMV-B66403",
+      "transactionId": "pay_pwi6qky73",
+      "razorpayOrderId": "order_2befdf13305c3a",
+      "gateway": "Razorpay",
+      "userId": "usr_45fc4bc0d901",
+      "userName": "yemesh",
+      "userPhone": "+91 8096965563",
+      "movieId": "bhogi",
+      "movieTitle": "BHOGI",
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr6uf9TabMvKgxb8PPkarcr1JPLW5uXj0zvOH9q9GOtg&s=10",
+      "fallbackPoster": "",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "theaterId": "pvr-icon-phoenix",
+      "theaterName": "PVR ICON: Phoenix Marketcity",
+      "showtimeId": "bhog-1",
+      "showtimeLabel": "11:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX",
+      "date": "2026-12-15",
+      "seats": [
+        "F3",
+        "G5"
+      ],
+      "snacks": [
+        {
+          "id": "snk-salted-popcorn",
+          "name": "Large Salted Popcorn",
+          "price": 180,
+          "qty": 1,
+          "lineTotal": 180
+        }
+      ],
+      "ticketSubtotal": 820,
+      "snacksSubtotal": 180,
+      "convenienceFee": 60,
+      "gstRate": 3,
+      "gstAmount": 31.8,
+      "totalAmount": 1091.8,
+      "currency": "INR",
+      "paymentMethod": "UPI",
+      "paymentSummary": "Razorpay UPI (PhonePe) • aarav@ybl",
+      "qrPayload": "IMOVIES|IMV-B66403|BHOGI|PVR ICON: Phoenix Marketcity|F3,G5|2026-12-15|11:30 AM|INR:1091.8",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T05:01:56.319Z"
+    },
+    {
+      "id": "bk_5566d48506",
+      "confirmationCode": "IMV-68CCCF",
+      "transactionId": "pay_pfwlsd9ns",
+      "razorpayOrderId": "order_1b0272c5ca62d5",
+      "gateway": "Razorpay",
+      "userId": "usr_45fc4bc0d901",
+      "userName": "yemesh",
+      "userPhone": "+91 8096965563",
+      "movieId": "ramayanam",
+      "movieTitle": "RAMAYANAM",
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmOE5sQl2OQo0vFtzACgEAFHH-1AGNiBjv1oAPFCbAL_DEZhL5xQsllwA&s=10",
+      "fallbackPoster": "",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "theaterId": "pvr-icon-phoenix",
+      "theaterName": "PVR ICON: Phoenix Marketcity",
+      "showtimeId": "rama-1",
+      "showtimeLabel": "11:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX",
+      "date": "2026-12-15",
+      "seats": [
+        "D8",
+        "F5"
+      ],
+      "snacks": [
+        {
+          "id": "snk-salted-popcorn",
+          "name": "Large Salted Popcorn",
+          "price": 180,
+          "qty": 1,
+          "lineTotal": 180
+        },
+        {
+          "id": "snk-cheese-caramel",
+          "name": "Caramel & Cheese Tub",
+          "price": 240,
+          "qty": 1,
+          "lineTotal": 240
+        }
+      ],
+      "ticketSubtotal": 680,
+      "snacksSubtotal": 420,
+      "convenienceFee": 60,
+      "gstRate": 3,
+      "gstAmount": 34.8,
+      "totalAmount": 1194.8,
+      "currency": "INR",
+      "paymentMethod": "UPI",
+      "paymentSummary": "Razorpay UPI (PhonePe) • aarav@ybl",
+      "qrPayload": "IMOVIES|IMV-68CCCF|RAMAYANAM|PVR ICON: Phoenix Marketcity|D8,F5|2026-12-15|11:30 AM|INR:1194.8",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T05:24:37.148Z"
+    },
+    {
+      "id": "bk_1941c48639",
+      "confirmationCode": "IMV-EABC6D",
+      "transactionId": "pay_424ejnva1",
+      "razorpayOrderId": "order_92eba99364cc06",
+      "gateway": "Razorpay",
+      "userId": "usr_45fc4bc0d901",
+      "userName": "yemesh",
+      "userPhone": "+91 8096965563",
+      "movieId": "avengers",
+      "movieTitle": "Avengers",
+      "posterUrl": "https://i.ytimg.com/vi/X1aFkAkFASk/maxresdefault.jpg",
+      "fallbackPoster": "",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "theaterId": "pvr-icon-phoenix",
+      "theaterName": "PVR ICON: Phoenix Marketcity",
+      "showtimeId": "aven-1",
+      "showtimeLabel": "11:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX",
+      "date": "2026-12-15",
+      "seats": [
+        "F6"
+      ],
+      "snacks": [
+        {
+          "id": "snk-cheese-caramel",
+          "name": "Caramel & Cheese Tub",
+          "price": 240,
+          "qty": 1,
+          "lineTotal": 240
+        }
+      ],
+      "ticketSubtotal": 480,
+      "snacksSubtotal": 240,
+      "convenienceFee": 30,
+      "gstRate": 3,
+      "gstAmount": 22.5,
+      "totalAmount": 772.5,
+      "currency": "INR",
+      "paymentMethod": "UPI",
+      "paymentSummary": "Razorpay UPI (PhonePe) • aarav@ybl",
+      "qrPayload": "IMOVIES|IMV-EABC6D|Avengers|PVR ICON: Phoenix Marketcity|F6|2026-12-15|11:30 AM|INR:772.5",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T05:33:52.589Z"
+    },
+    {
+      "id": "bk_45377a91a5",
+      "confirmationCode": "IMV-7BF219",
+      "transactionId": "pay_arnfe3x8o",
+      "razorpayOrderId": "order_5bb1370ada3fd8",
+      "gateway": "Razorpay",
+      "userId": "usr_45fc4bc0d901",
+      "userName": "yemesh",
+      "userPhone": "+91 8096965563",
+      "movieId": "love-and-war",
+      "movieTitle": "LOVE AND WAR",
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZLTNlEvJFSozi3AK_eqFkKVE1h_p6kUu_fRSb0W9-Ng&s=10",
+      "fallbackPoster": "",
+      "posterGradient": "linear-gradient(135deg, #1b1464 0%, #7b1fa2 48%, #ff3366 100%)",
+      "theaterId": "pvr-icon-phoenix",
+      "theaterName": "PVR ICON: Phoenix Marketcity",
+      "showtimeId": "love-1",
+      "showtimeLabel": "11:30 AM",
+      "screen": "IMAX Laser • Screen 1",
+      "format": "IMAX",
+      "date": "2026-12-15",
+      "seats": [
+        "F6",
+        "G4"
+      ],
+      "snacks": [
+        {
+          "id": "snk-salted-popcorn",
+          "name": "Large Salted Popcorn",
+          "price": 180,
+          "qty": 1,
+          "lineTotal": 180
+        }
+      ],
+      "ticketSubtotal": 860,
+      "snacksSubtotal": 180,
+      "convenienceFee": 60,
+      "gstRate": 3,
+      "gstAmount": 33,
+      "totalAmount": 1133,
+      "currency": "INR",
+      "paymentMethod": "UPI",
+      "paymentSummary": "Razorpay UPI (PhonePe) • aarav@ybl",
+      "qrPayload": "IMOVIES|IMV-7BF219|LOVE AND WAR|PVR ICON: Phoenix Marketcity|F6,G4|2026-12-15|11:30 AM|INR:1133",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T08:21:44.524Z"
+    }
+  ],
+  "movieRequests": [],
+  "theaters": [
+    {
+      "id": "pvr-icon-phoenix",
+      "name": "PVR ICON: Phoenix Marketcity",
+      "location": "Whitefield / Lower Parel • IMAX Laser & 4DX",
+      "screens": [
+        "IMAX Laser • Screen 1",
+        "4DX Motion • Screen 2",
+        "LUXE Recliner • Screen 3"
+      ],
+      "formats": [
+        "IMAX",
+        "4DX",
+        "Dolby Atmos"
+      ],
+      "distance": "2.4 km"
+    },
+    {
+      "id": "inox-megaplex-inorbit",
+      "name": "INOX Megaplex: Inorbit Mall",
+      "location": "HITEC City / Malad • Insignia Gold",
+      "screens": [
+        "IMAX 3D • Screen 1",
+        "Insignia Gold • Screen 4",
+        "Dolby Atmos • Screen 2"
+      ],
+      "formats": [
+        "IMAX 3D",
+        "VIP",
+        "2D"
+      ],
+      "distance": "4.1 km"
+    },
+    {
+      "id": "amb-cinemas",
+      "name": "AMB Cinemas: Gachibowli",
+      "location": "Gachibowli • Laser Projection & M-Cube Atmos",
+      "screens": [
+        "M-Cube Atmos • Screen 1",
+        "Laser 4K • Screen 2",
+        "VIP Lounge • Screen 5"
+      ],
+      "formats": [
+        "IMAX",
+        "Dolby Atmos",
+        "VIP"
+      ],
+      "distance": "5.8 km"
+    },
+    {
+      "id": "cinepolis-nexus",
+      "name": "Cinepolis: Nexus Mall",
+      "location": "Kukatpally / Koramangala • RealD 3D",
+      "screens": [
+        "RealD 3D • Screen 2",
+        "VIP Club • Screen 4",
+        "Dolby 7.1 • Screen 1"
+      ],
+      "formats": [
+        "3D",
+        "VIP",
+        "2D"
+      ],
+      "distance": "6.5 km"
+    },
+    {
+      "id": "prasads-multiplex",
+      "name": "Prasads Multiplex: Necklace Road",
+      "location": "Khairatabad • PCX Large Format",
+      "screens": [
+        "PCX Large Screen • Hall 1",
+        "Dolby Atmos • Hall 3",
+        "Gold Class • Hall 5"
+      ],
+      "formats": [
+        "IMAX",
+        "Dolby Atmos",
+        "2D"
+      ],
+      "distance": "7.2 km"
+    }
+  ],
+  "snacks": [
+    {
+      "id": "snk-salted-popcorn",
+      "name": "Large Salted Popcorn",
+      "category": "Popcorn",
+      "description": "Freshly popped theater butter-salted tub",
+      "price": 180,
+      "tag": "Bestseller",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "snk-cheese-caramel",
+      "name": "Caramel & Cheese Tub",
+      "category": "Popcorn",
+      "description": "Half cheddar cheese, half gourmet caramel",
+      "price": 240,
+      "tag": "Chef Special",
+      "color": "#fb923c"
+    },
+    {
+      "id": "snk-nachos-salsa",
+      "name": "Loaded Nachos & Salsa",
+      "category": "Snacks",
+      "description": "Crispy corn tortillas with warm jalapeño cheese dip",
+      "price": 190,
+      "tag": "Crispy",
+      "color": "#ef4444"
+    },
+    {
+      "id": "snk-cold-coffee-combo",
+      "name": "Pepsi & Fries Combo",
+      "category": "Beverages",
+      "description": "Chilled 500ml Pepsi + seasoned peri-peri fries",
+      "price": 220,
+      "tag": "Value Deal",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "snk-couple-combo",
+      "name": "IMAX Couple Tub Combo",
+      "category": "Combos",
+      "description": "2 Regular Popcorns + 2 Cold Drinks + Nachos",
+      "price": 490,
+      "tag": "Save ₹120",
+      "color": "#a855f7"
+    }
+  ],
+  "otpChallenges": []
+}

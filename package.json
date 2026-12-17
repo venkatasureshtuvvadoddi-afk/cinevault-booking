@@ -1,0 +1,12 @@
+{
+  "name": "imovies-booking",
+  "version": "1.0.0",
+  "description": "IMOVIES online movie ticket booking with client/server MVC architecture and MongoDB persistence.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "optionalDependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
